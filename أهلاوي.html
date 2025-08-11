@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أهلاوي</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Cairo', sans-serif;
+            background-color: #f8f8f8;
+            transition: all 0.5s ease-in-out;
+        }
+        header {
+            background-color: #8b0000;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            position: relative;
+        }
+        header h1 {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin: 0;
+            font-size: 2em;
+        }
+        .blink {
+            animation: blink 1s infinite;
+            font-size: 14px;
+            margin-top: 5px;
+            color: yellow;
+            font-weight: bold;
+        }
+        @keyframes blink {
+            0%, 50%, 100% { opacity: 1; }
+            25%, 75% { opacity: 0; }
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #a50000;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+            transition: background 0.3s;
+        }
+        nav a:hover {
+            background-color: #d10000;
+        }
+        .content {
+            padding: 30px;
+            text-align: center;
+            animation: fadeIn 1s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .match-card {
+            background: white;
+            padding: 15px;
+            margin: 15px auto;
+            max-width: 400px;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+            border-radius: 10px;
+            transition: transform 0.3s;
+            text-align: center;
+        }
+        .match-card:hover {
+            transform: scale(1.05);
+        }
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #a50000;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background-color: #d10000;
+        }
+        .match-logo {
+            width: 30px;
+            height: 30px;
+            vertical-align: middle;
+            margin: 0 5px;
+        }
+        #matches h2 {
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>أهلاوي 🦅❤️</h1>
+    <div class="blink">الموقع تجريبي تحت الإنشاء</div>
+</header>
+
+<nav>
+    <a href="#" onclick="showPage('home')">الرئيسية</a>
+    <a href="#" onclick="showPage('matches')">موعد المباريات</a>
+    <a href="#" onclick="showPage('booking')">المباريات المتاحة للحجز</a>
+    <a href="#" onclick="showPage('support')">الدعم</a>
+</nav>
+
+<div id="home" class="content">
+    <h2 style="font-size: 2em; margin-top: 100px;">مرحبا بك في موقع أهلاوي</h2>
+    <p>تابع مواعيد المباريات واحجز تذكرتك بكل سهولة</p>
+</div>
+
+<div id="matches" class="content" style="display:none;">
+    <h2>موعد مباريات الأهلي القادمة</h2>
+
+    <div class="match-card">
+        <img src="https://upload.wikimedia.org/wikipedia/ar/0/0a/Al_Ahly_SC_logo.png" class="match-logo"> الأهلي 
+        × 
+        <img src="https://upload.wikimedia.org/wikipedia/ar/2/20/Pharco_FC_logo.png" class="match-logo"> فاركو  
+        <br>15 أغسطس 2025 - 9:00 مساء  
+        <br>استاد القاهرة الدولي
+    </div>
+
+    <div class="match-card">
+        <img src="https://upload.wikimedia.org/wikipedia/ar/0/0a/Al_Ahly_SC_logo.png" class="match-logo"> الأهلي 
+        × 
+        <img src="https://upload.wikimedia.org/wikipedia/ar/f/f9/Ghazl_El_Mahalla_SC_logo.png" class="match-logo"> غزل المحلة  
+        <br>25 أغسطس 2025 - 6:00 مساء  
+        <br>استاد غزل المحلة
+    </div>
+
+    <div class="match-card">
+        <img src="https://upload.wikimedia.org/wikipedia/ar/0/0a/Al_Ahly_SC_logo.png" class="match-logo"> الأهلي 
+        × 
+        <img src="https://upload.wikimedia.org/wikipedia/ar/0/0b/Pyramids_FC_logo.png" class="match-logo"> بيراميدز  
+        <br>30 أغسطس 2025 - 9:00 مساء  
+        <br>استاد القاهرة الدولي
+    </div>
+</div>
+
+<div id="booking" class="content" style="display:none;">
+    <h2>المباريات المتاحة للحجز</h2>
+    <div class="match-card">
+        <img src="https://upload.wikimedia.org/wikipedia/ar/0/0a/Al_Ahly_SC_logo.png" class="match-logo"> الأهلي 
+        × 
+        <img src="https://upload.wikimedia.org/wikipedia/ar/2/20/Pharco_FC_logo.png" class="match-logo"> فاركو  
+        <br>15 أغسطس 2025 - 9:00 مساء  
+        <br>استاد القاهرة الدولي
+        <br><br>
+        <a href="https://www.tazkarti.com/" target="_blank" class="btn">احجز الآن</a>
+    </div>
+</div>
+
+<div id="support" class="content" style="display:none;">
+    <h2>التواصل مع الدعم الفني</h2>
+    <div class="match-card">
+        تواصل على واتساب:
+        <br><br>
+        <a href="https://wa.me/201000000000" target="_blank" class="btn">اضغط هنا</a>
+    </div>
+</div>
+
+<script>
+    function showPage(pageId) {
+        document.querySelectorAll('.content').forEach(sec => sec.style.display = 'none');
+        document.getElementById(pageId).style.display = 'block';
+    }
+</script>
+
+</body>
+</html>
